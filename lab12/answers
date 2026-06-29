@@ -1,0 +1,14 @@
+Section 2
+1. Which repetition approach is less efficient; a loop or a recursive function? Why?
+
+A recursive function is less efficient.
+
+Why: Each recursive call allocates a new stack frame in memory. This adds overhead for managing memory and tracking function return addresses. Loops reuse the same memory space, making them faster and lighter.
+
+2. When should you choose a recursive algorithm over an iterative algorithm?
+
+    Choose recursion when working with hierarchical data structures like trees or graphs.
+
+    Choose recursion for divide-and-conquer algorithms like Merge Sort or Quick Sort.
+
+    Choose recursion when it significantly simplifies the code and improves readability.
